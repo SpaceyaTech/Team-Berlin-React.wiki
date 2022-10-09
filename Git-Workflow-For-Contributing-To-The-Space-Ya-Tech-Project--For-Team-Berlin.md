@@ -12,7 +12,7 @@ practically all programming languages available. If you would love to contribute
 which is not listed, talk to you team lead so that arrangements can be made for the repository to be created. 
 
 For this document, we will suppose that you want to contribute a new feature to The Team Berlin Repository
-[sympy/sympy](https://github.com/sympy/sympy).
+[Team-Berlin](https://github.com/SpaceyaTech/Team-Berlin).
 
 **NOTE: If you want to test out this guide without making an
 actual fix, please test against THIS REPO (`asmeurer/git-workflow`). Do not
@@ -22,10 +22,10 @@ change.**
 ## Cloning and forking the repository
 
 **Note: The steps in this section only need to be performed once per
-repository (e.g., if you contribute a second change to sympy/sympy, you would
+repository (e.g., if you contribute a second change to The Team Berlin Repository, you would
 not need to repeat them, but if you contribute to
-[sympy/sympy-live](https://github.com/sympy/sympy-live) you will need to
-repeat them for that repository).**
+[Team-Berlin-Angular](https://github.com/SpaceyaTech/Team-Berlin-Angular) you will need to
+repeat them for the second repository repository).**
 
 1. **Clone the repository.** Click the green "<font color="green">Clone or download</font>" button <font color="blue">①</font>,
    and copy the url <font color="blue">②</font> and type
@@ -33,23 +33,20 @@ repeat them for that repository).**
    <code>git clone <i>clone-url</i></code>
 
    at the terminal. Replace *`clone-url`* with the url that has been copied to
-   your clipboard. For sympy/sympy, it will be
-   `git@github.com:sympy/sympy.git`. If you have not set up your ssh keys with
+   your clipboard. For Team-Berlin, it will be
+   `git@github.com:SpaceyaTech/Team-Berlin.git`. If you have not set up your ssh keys with
    GitHub, use the https url by first clicking the `https` button <font
    color="blue">③</font>.
 
-   ![clone.png](clone.png)
 
    *Note: It is important that you clone from the repo you are contributing
-   to (like sympy/sympy),* not *your fork of the repo.*
+   to (like Team-Berlin),* not *your fork of the repo.*
 
 2. **Fork the repo on GitHub to your personal account.** Click the `Fork`
-   button on the sympy/sympy page.
+   button on the Team-Berlin page.
 
-   ![fork.png](fork.png)
+  
 
-   If you are presented with a list of organizations, click on your GitHub
-   username.
 
 3. **Add your fork as a remote.** This remote will be named after your github
    username.  Go to the fork of your repository, in this case,
