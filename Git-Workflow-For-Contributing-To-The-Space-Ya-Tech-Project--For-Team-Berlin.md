@@ -1,15 +1,13 @@
 # Git workflow
 
 This document describes the git workflow that should be used when contributing
-to open source projects on GitHub. It assumes a very basic understanding of
-git (commits, branches, etc.) using the command line.
+to the Team Berlin open source project on GitHub. It assumes a very basic understanding of
+git (commits, branches, etc.) using the command line. If you are not sure of the commands, ask your
+Team Lead to help you find a mentor to get started with version control.
 
-*Note: This workflow is designed for open source (i.e., public)
-repositories. The workflow for private repositories may be slightly different,
-in particular, the repository's team may prefer for you to not fork the repo
-but rather push branches to it directly (although note that GitHub does allow
-you to fork private repositories that you have push access to and keeps the
-fork private).*
+#Find The Right Team and Repository To Contribute To
+Before you can start contributing to any project, make sure that you are in the right team on github
+and have found the right repository
 
 For this document, we will suppose that you want to contribute a patch to
 [sympy/sympy](https://github.com/sympy/sympy).
