@@ -7,9 +7,11 @@ Team Lead to help you find a mentor to get started with version control.
 
 #Find The Right Team and Repository To Contribute To
 Before you can start contributing to any project, make sure that you are in the right team on github
-and have found the right repository
+and have found the right repository to contribute to. We have teams and respective repositories for 
+practically all programming languages available. If you would love to contribute to a programming language 
+which is not listed, talk to you team lead so that arrangements can be made for the repository to be created. 
 
-For this document, we will suppose that you want to contribute a patch to
+For this document, we will suppose that you want to contribute a new feature to The Team Berlin Repository
 [sympy/sympy](https://github.com/sympy/sympy).
 
 **NOTE: If you want to test out this guide without making an
