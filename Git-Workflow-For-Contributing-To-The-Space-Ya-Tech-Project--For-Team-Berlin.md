@@ -46,7 +46,7 @@ repeat them for the second repository repository).**
 
 3. **Add your fork as a remote.** This remote will be named after your github
    username.  Go to the fork of your repository, in this case,
-   <code>https://github.com/<i>your-username</i>/sympy</code> (replace *`your-username`* with
+   <code>https://github.com/<i>your-username</i>/Team-Berlin</code> (replace *`your-username`* with
    your GitHub username), and copy the clone url as in step 1. `cd` to your
    clone from step 1 and run
 
@@ -58,7 +58,7 @@ repeat them for the second repository repository).**
    *`fork-url`* with the url that was copied to your clipboard). You will be
    able to tell it is your fork url because it will have your GitHub username
    in it. For instance, if your username is `github_user`, you would run the
-   command `git remote add github_user git@github.com:github_user/sympy.git`.
+   command `git remote add github_user git@github.com:github_user/team-berlin.git`.
 
 Remember, the above three steps only need to be performed once per
 repository. Once you have cloned and forked a repository once, there is no
@@ -67,19 +67,19 @@ need to clone or fork it again.
 ## Making changes
 
 Before you make any changes, you should make a branch. Remember to **never
-commit to master**. The command `git status` will tell you what branch you are
+commit to main**. The command `git status` will tell you what branch you are
 on. I recommend putting the git branch in your command prompt, so that you
 will always know what branch you are on. See
 [this guide](http://stackoverflow.com/a/24716445/161801) on how to do this.
 
-It is important that you never commit to master because master will be the
+It is important that you never commit to the develop branch because the develop branch will be the
 branch that you pull upstream changes from (e.g., changes from
-sympy/sympy).
+Team-Berlin repository).
 
-1. **Update master.** Before you make any changes, first checkout master
+1. **Update develop.** Before you make any changes, first checkout develop
 
    ```
-   git checkout master
+   git checkout develop
    ```
 
    and pull in the latest changes
@@ -88,19 +88,19 @@ sympy/sympy).
    git pull
    ```
 
-   This will make it so that your changes are against the very latest master,
+   This will make it so that your changes are against the very latest changes in the develop branch,
    which will reduce the likelihood of merge conflicts due to your changes
    conflicting with changes made by someone else.
 
 2. **Create a branch.** Once you have done this, create a new branch. You
    should make a branch name that is short, descriptive, and unique. Some
-   examples of good branch names are `fix-install`, `docs-cleanup`, and
-   `add-travis-ci`. Some examples of bad branch names are `feature`, `fix`,
+   examples of good branch names are `create-header-component`, `docs-cleanup`, and
+   `fix-footer-component`. Some examples of bad branch names are `feature`, `fix`,
    and `patch`. The branch name choice is not too important, so don't stress
    over it, but it is what people will use to reference your changes if they
    want to pull them down on their own computers to test them, so a good name
    will make it easier for others to understand what your branch does. In this
-   example, the branch name is `fix-install`.
+   example, the branch name is `fix-footer-component`.
 
    To create the branch, run
 
@@ -137,25 +137,12 @@ sympy/sympy).
    *`branch-name`* with the name of the branch).
 
 5. **Make a pull request.** If you then go to your fork on GitHub, you should
-   see a button to create a pull request from your branch. It will look
-   something like this:
+   see a button to create a pull request from your branch. 
 
-   ![pull.png](pull.png)
-
-   If you do not see this, go to the GitHub page for your fork <font
-   color="blue">①</font>, select the branch from the branch popup <font
-   color="blue">②</font> and click the pull request button <font
-   color="blue">③</font>.
-
-   ![pull2.png](pull2.png)
-
-   Once doing this, you will be presented with a page. This page will show you
-   the diff of the changes. Double check them to make sure you are making a
-   pull request against the right branch.
 
    Things to check here are that the base fork is the upstream repo <font
-   color="blue">①</font> (in this case, sympy/sympy) and the branch for the
-   upstream repo is master, and that the head fork is your fork <font
+   color="blue">①</font>  and the branch for the
+   upstream repo is develop, and that the head fork is your fork <font
    color="blue">②</font> and the branch is the branch you wish to make the
    pull request from.
 
@@ -182,7 +169,6 @@ sympy/sympy).
    Once you are done, click the "create pull request" button <font
    color="blue">⑤</font>.
 
-   ![pull3.png](pull3.png)
 
 6. **Pushing additional changes**. Once you have created the pull request, it
    will likely be reviewed and some additional fixes will be necessary. **Do
@@ -195,8 +181,8 @@ sympy/sympy).
    be reviewed again.
 
 Once the pull request has been reviewed successfully, someone with push access
-to the main repository will merge it in. At this point you are done. You can
-checkout master and pull as described in step 1 and your changes should be
+to the develop branch  will merge your changes which will later be merged into the main repository will merge it in. At this point you are done. You can
+checkout develop and pull as described in step 1 and your changes should be
 there.
 
 ## Important points
@@ -205,9 +191,9 @@ The important things to remember from this document are
 
 1. You only need to clone and fork once per repository.
 
-2. Always clone from the main repository and add your fork as a remote.
+2. Always clone from the develop repository and add your fork as a remote.
 
-3. Never commit to master. Create a branch and commit to it.
+3. Never commit to develop or main. Create a branch and commit to it.
 
 4. Use `git status` often to check what branch you are on and see if you have
    any uncommitted changes.
