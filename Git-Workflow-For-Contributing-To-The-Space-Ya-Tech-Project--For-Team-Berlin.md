@@ -5,11 +5,12 @@ to the Team Berlin open source project on GitHub. It assumes a very basic unders
 git (commits, branches, etc.) using the command line. If you are not sure of the commands, ask your
 Team Lead to help you find a mentor to get started with version control.
 
-#Find The Right Team and Repository To Contribute To
+## Find The Right Team and Repository To Contribute To
 Before you can start contributing to any project, make sure that you are in the right team on github
 and have found the right repository to contribute to. We have teams and respective repositories for 
 practically all programming languages available. If you would love to contribute to a programming language 
 which is not listed, talk to you team lead so that arrangements can be made for the repository to be created. 
+
 
 For this document, we will suppose that you want to contribute a new feature to The Team Berlin Repository
 [Team-Berlin](https://github.com/SpaceyaTech/Team-Berlin).
