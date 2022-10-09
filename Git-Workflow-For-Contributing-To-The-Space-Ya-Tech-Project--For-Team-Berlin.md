@@ -15,11 +15,6 @@ which is not listed, talk to you team lead so that arrangements can be made for 
 For this document, we will suppose that you want to contribute a new feature to The Team Berlin Repository
 [Team-Berlin](https://github.com/SpaceyaTech/Team-Berlin).
 
-**NOTE: If you want to test out this guide without making an
-actual fix, please test against THIS REPO (`asmeurer/git-workflow`). Do not
-make a pull request against `sympy/sympy` unless you are making an actual
-change.**
-
 ## Cloning and forking the repository
 
 **Note: The steps in this section only need to be performed once per
