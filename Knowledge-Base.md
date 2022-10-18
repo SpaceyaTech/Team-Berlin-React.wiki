@@ -17,7 +17,7 @@ The acceptance criteria is used to check if the user story has been worked on co
 ### _example story_
 As a logged-out user  
 I want to be able to sign in to the website  
-So that I can find access my personal profile   
+So that I can access my personal profile   
 ### _example acceptance criteria_
 **Scenario**:    
 System user signs in with valid credentials    
