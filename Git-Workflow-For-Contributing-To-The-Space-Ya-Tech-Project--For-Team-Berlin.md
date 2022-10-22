@@ -22,8 +22,9 @@ repository (e.g., if you contribute a second change to The Team Berlin Repositor
 not need to repeat them, but if you contribute to
 [Team-Berlin-Angular](https://github.com/SpaceyaTech/Team-Berlin-Angular) you will need to
 repeat them for the second repository repository).**
-
-1. **Clone the repository.** Click the green "<font color="green">Clone or download</font>" button <font color="blue">①</font>,
+1.**Fork the repo on GitHub to your personal account.** Click the `Fork`
+   button on the Team-Berlin page.
+2. **Clone the repository.** Click the green "<font color="green">Clone or download</font>" button <font color="blue">①</font>,
    and copy the url <font color="blue">②</font> and type
 
    <code>git clone <i>clone-url</i></code>
@@ -37,11 +38,6 @@ repeat them for the second repository repository).**
 
    *Note: It is important that you clone from the repo you are contributing
    to (like Team-Berlin),* not *your fork of the repo.*
-
-2. **Fork the repo on GitHub to your personal account.** Click the `Fork`
-   button on the Team-Berlin page.
-
-  
 
 
 3. **Add your fork as a remote.** This remote will be named after your github
